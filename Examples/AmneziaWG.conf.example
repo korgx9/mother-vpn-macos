@@ -1,0 +1,20 @@
+# Template only. Replace the placeholders and save as a .conf file.
+# Use a client profile issued for this device.
+
+[Interface]
+PrivateKey = <client-private-key>
+Address = <assigned-client-address-with-prefix>
+
+# Optional. Use the DNS, MTU and AmneziaWG options from your issued profile.
+# DNS = <vpn-dns-server>
+# MTU = <tunnel-mtu>
+# Add any J*, S*, H* or I* options supplied by your VPN administrator here.
+
+[Peer]
+PublicKey = <server-public-key>
+Endpoint = <server-host>:<udp-port>
+AllowedIPs = <routed-networks-in-cidr-notation>
+
+# Optional. Include only if supplied by your VPN administrator.
+# PresharedKey = <peer-preshared-key>
+# PersistentKeepalive = <interval-in-seconds>

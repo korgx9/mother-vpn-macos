@@ -1,0 +1,10 @@
+/Vendor/
+/build/
+/DerivedData/
+/Config/Local.xcconfig
+/Config/App-Info.plist
+/Config/Tunnel-Info.plist
+/MotherVPN.xcodeproj/
+*.conf
+*.mobileconfig
+.DS_Store

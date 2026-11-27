@@ -1,0 +1,3 @@
+// Override values in Local.xcconfig for your Apple Developer team.
+MOTHER_BUNDLE_ID = com.korgx9.MotherVPN
+#include? "Local.xcconfig"
